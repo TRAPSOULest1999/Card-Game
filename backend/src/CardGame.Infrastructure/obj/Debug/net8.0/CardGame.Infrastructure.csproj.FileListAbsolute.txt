@@ -1,0 +1,17 @@
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.AssemblyInfo.cs
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Infrastructure.deps.json
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Infrastructure.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Infrastructure.pdb
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Application.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Domain.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Domain.pdb
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\bin\Debug\net8.0\CardGame.Application.pdb
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.FD950D32.Up2Date
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\refint\CardGame.Infrastructure.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\CardGame.Infrastructure.pdb
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Infrastructure\obj\Debug\net8.0\ref\CardGame.Infrastructure.dll

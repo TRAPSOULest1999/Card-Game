@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E02A83C8-C659-460E-B76B-4C0390F6DBDC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGame.Api", "src\CardGame.Api\CardGame.Api.csproj", "{E9DEF27A-7CE9-4534-B4A2-62579A387483}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGame.Domain", "src\CardGame.Domain\CardGame.Domain.csproj", "{32540AAB-4A6F-4552-9D1B-485005FBC034}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGame.Application", "src\CardGame.Application\CardGame.Application.csproj", "{65CE846D-AD7D-4F44-BF3D-4181B575FFFF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGame.Infrastructure", "src\CardGame.Infrastructure\CardGame.Infrastructure.csproj", "{80A10877-4BEC-4086-B1F6-FCF676CED848}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{63B02959-3B5E-459D-90D2-9D997D5C456D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGame.Tests", "tests\CardGame.Tests\CardGame.Tests.csproj", "{E5B24DB2-B79F-47F2-ADC3-208027622D7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E9DEF27A-7CE9-4534-B4A2-62579A387483}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9DEF27A-7CE9-4534-B4A2-62579A387483}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9DEF27A-7CE9-4534-B4A2-62579A387483}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9DEF27A-7CE9-4534-B4A2-62579A387483}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32540AAB-4A6F-4552-9D1B-485005FBC034}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32540AAB-4A6F-4552-9D1B-485005FBC034}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32540AAB-4A6F-4552-9D1B-485005FBC034}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32540AAB-4A6F-4552-9D1B-485005FBC034}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65CE846D-AD7D-4F44-BF3D-4181B575FFFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65CE846D-AD7D-4F44-BF3D-4181B575FFFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65CE846D-AD7D-4F44-BF3D-4181B575FFFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65CE846D-AD7D-4F44-BF3D-4181B575FFFF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80A10877-4BEC-4086-B1F6-FCF676CED848}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80A10877-4BEC-4086-B1F6-FCF676CED848}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80A10877-4BEC-4086-B1F6-FCF676CED848}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80A10877-4BEC-4086-B1F6-FCF676CED848}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5B24DB2-B79F-47F2-ADC3-208027622D7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5B24DB2-B79F-47F2-ADC3-208027622D7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5B24DB2-B79F-47F2-ADC3-208027622D7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5B24DB2-B79F-47F2-ADC3-208027622D7C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E9DEF27A-7CE9-4534-B4A2-62579A387483} = {E02A83C8-C659-460E-B76B-4C0390F6DBDC}
+		{32540AAB-4A6F-4552-9D1B-485005FBC034} = {E02A83C8-C659-460E-B76B-4C0390F6DBDC}
+		{65CE846D-AD7D-4F44-BF3D-4181B575FFFF} = {E02A83C8-C659-460E-B76B-4C0390F6DBDC}
+		{80A10877-4BEC-4086-B1F6-FCF676CED848} = {E02A83C8-C659-460E-B76B-4C0390F6DBDC}
+		{E5B24DB2-B79F-47F2-ADC3-208027622D7C} = {63B02959-3B5E-459D-90D2-9D997D5C456D}
+	EndGlobalSection
+EndGlobal

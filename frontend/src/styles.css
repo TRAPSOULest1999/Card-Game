@@ -1,0 +1,214 @@
+:root { color-scheme: dark; }
+
+body {
+  min-height: 100vh;
+  background-color: #12181f;
+  color: white;
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 16px;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 800;
+  font-size: 48px;
+  margin: 10px 0 20px;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;         
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  
+  .cg-btn {
+    padding: 10px 18px;
+    font-size: 18px;
+    border-radius: 10px;
+    background-color: #27ae60;
+    color: white;
+    border: 0;
+    cursor: pointer;
+    white-space: nowrap;      
+    text-decoration: none;    
+    display: inline-flex;     
+    align-items: center;
+    justify-content: center;
+  }
+  .cg-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.cg-btn.secondary { background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.18); }
+
+.cg-link { color: #a7c7ff; text-decoration: none; }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.topbar-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+
+.hint {
+  opacity: 0.75;
+  text-align: center;
+  margin-top: 18px;
+}
+
+/* meta panels */
+.game-meta {
+  margin: 18px 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.10);
+}
+
+.players { display: grid; gap: 14px; }
+
+/* Player panel */
+.player {
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.10);
+}
+
+.player.winner {
+  border: 1px solid rgba(39, 174, 96, 0.85);
+  box-shadow: 0 0 0 1px rgba(39, 174, 96, 0.25);
+}
+
+.player-header { margin-bottom: 10px; }
+.player-title { font-weight: 800; font-size: 18px; }
+.player-meta { opacity: 0.85; font-size: 14px; }
+
+/* 5 cards per player */
+.hand-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+/* Card tile (no flipping) */
+.cg-card {
+  height: 140px;
+  border-radius: 12px;
+  background: white;
+  color: #111;
+  position: relative;
+  padding: 10px;
+}
+
+.cg-card.red { color: #b10000; }
+
+.cg-card-top {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 900;
+}
+
+.cg-rank { font-size: 20px; }
+.cg-suit { font-size: 20px; }
+
+.cg-card-mid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 44px;
+  opacity: 0.18;
+}
+
+.cg-card-foot {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+/* Error banner */
+.cg-error {
+  margin: 14px auto;
+  max-width: 980px;
+  padding: 12px;
+  border-radius: 10px;
+  background: rgba(255, 0, 0, 0.10);
+  border: 1px solid rgba(255, 0, 0, 0.35);
+}
+.cg-error-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.cg-trace { opacity: 0.7; margin-top: 8px; font-size: 12px; }
+
+/* Loading overlay */
+.cg-loading {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: grid;
+  place-items: center;
+}
+.cg-loading-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 14px 16px;
+  border-radius: 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.spinner {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: rgba(255,255,255,0.9);
+  animation: spin 0.8s linear infinite;
+}
+  .panel {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.10);
+  }
+  
+  .panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  
+  .list { list-style: none; padding: 0; margin: 10px 0 0; }
+  .list-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .muted { opacity: 0.75; }  
+@keyframes spin { to { transform: rotate(360deg); } }

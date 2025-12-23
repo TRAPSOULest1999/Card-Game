@@ -1,0 +1,15 @@
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\CardGame.Application.csproj.AssemblyReference.cache
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\CardGame.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\CardGame.Application.AssemblyInfoInputs.cache
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\CardGame.Application.AssemblyInfo.cs
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\CardGame.Application.csproj.CoreCompileInputs.cache
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\bin\Debug\net8.0\CardGame.Application.deps.json
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\bin\Debug\net8.0\CardGame.Application.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\bin\Debug\net8.0\CardGame.Application.pdb
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\bin\Debug\net8.0\CardGame.Domain.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\bin\Debug\net8.0\CardGame.Domain.pdb
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\CardGame.48734D56.Up2Date
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\CardGame.Application.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\refint\CardGame.Application.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\CardGame.Application.pdb
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Application\obj\Debug\net8.0\ref\CardGame.Application.dll

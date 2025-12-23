@@ -1,0 +1,11 @@
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.AssemblyInfoInputs.cache
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.AssemblyInfo.cs
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.csproj.CoreCompileInputs.cache
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\bin\Debug\net8.0\CardGame.Domain.deps.json
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\bin\Debug\net8.0\CardGame.Domain.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\bin\Debug\net8.0\CardGame.Domain.pdb
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\obj\Debug\net8.0\refint\CardGame.Domain.dll
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\obj\Debug\net8.0\CardGame.Domain.pdb
+C:\Users\neole\Documents\Cyberbyzance\Software\card-game\backend\src\CardGame.Domain\obj\Debug\net8.0\ref\CardGame.Domain.dll
